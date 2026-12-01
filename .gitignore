@@ -1,0 +1,8 @@
+# Puzzle inputs: Advent of Code asks that inputs not be shared
+input/
+
+# GHC build output
+*.exe
+*.o
+*.hi
+dist-newstyle/
